@@ -222,7 +222,13 @@ function checkEnd() {
         playerScores.forEach((s, i) => {
           const row = document.createElement('div');
           row.className = 'row';
-          row.innerHTML = `<span>Player ${i + 1}</span><strong>${s} Pairs</strong>`;
+          if (winners.includes(i + 1)) {
+            row.style.backgroundColor = '#304859';
+            row.style.color = '#FCFCFC';
+            row.style.borderRadius = '8px';
+            row.style.padding = '12px 20px';
+          }
+          row.innerHTML = `<span>Player ${i + 1} ${winners.includes(i + 1) ? '(Winner!)' : ''}</span><strong>${s} Pairs</strong>`;
           results.appendChild(row);
         });
       }

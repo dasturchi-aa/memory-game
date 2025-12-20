@@ -52,6 +52,9 @@ body {
 	background: #bcced9;
 	font-weight: bold;
 }
+.btn:hover {
+	background-color:#6395B8;
+}
 
 .btn.active {
 	background: #304859;
@@ -211,4 +214,5 @@ button.secondary {
 	border-radius: 26px;
 	border: none;
 	cursor: pointer;
+	color: #304859;
 }
